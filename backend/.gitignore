@@ -1,0 +1,19 @@
+### Build output ###
+dist/
+coverage/
+
+### Environment ###
+.env
+.env.*
+!.env.example
+
+### Node / Prisma ###
+node_modules/
+npm-debug.log*
+
+### VS Code ###
+.vscode/
+
+### IDE ###
+.idea/
+*.iml
